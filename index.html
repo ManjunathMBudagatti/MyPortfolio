@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manjunath | Full Stack Developer</title>
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Background Shapes -->
+    <div id="floating-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Manjunath<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary nav-btn">Let's Talk</a>
+            
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1200">
+                    <div class="badge">Full Stack Developer</div>
+                    <h1 class="hero-title">
+                        Building <span class="gradient-text">digital</span><br>
+                        experiences that matter.
+                    </h1>
+                    <p class="hero-desc">
+                        Hi, I'm Manjunath M Budagatti. I specialize in crafting scalable enterprise applications using .NET Core, Angular, and SQL Server.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary btn-large">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/ManjunathMBudagatti" target="_blank" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="mailto:manjunathmbudagatti@gmail.com" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="blob-container">
+                        <div class="blob-shape"></div>
+                        <img src="assets/mypic.png" alt="Manjunath" class="profile-img">
+                        <!-- Floating Tech Icons around profile -->
+                        <div class="floating-tech tech-1"><i class="fa-brands fa-angular"></i></div>
+                        <div class="floating-tech tech-2"><i class="fa-brands fa-microsoft"></i></div>
+                        <div class="floating-tech tech-3"><i class="fa-solid fa-database"></i></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SVG Wave at bottom of hero -->
+            <div class="custom-shape-divider-bottom">
+                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,130.85,133.56,204.3,130.6,243.68,129.1,283.47,118.89,321.39,56.44Z" class="shape-fill"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h2 class="section-title">My Journey</h2>
+                    <p class="section-subtitle">Professional Experience</p>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Job 1 -->
+                    <div class="timeline-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="timeline-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jun 2025 – Present</span>
+                            <h3 class="timeline-role">Full Stack Developer</h3>
+                            <h4 class="timeline-company">RPNC Systems Pvt Ltd</h4>
+                            <p>Reduced API response time by 30% via SQL query optimization. Built scalable ASP.NET Web APIs and connected them with responsive Angular components. Managed end-to-end deployments.</p>
+                        </div>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="timeline-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="timeline-icon"><i class="fa-solid fa-car"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Aug 2025 – Nov 2025</span>
+                            <h3 class="timeline-role">Backend Developer</h3>
+                            <h4 class="timeline-company">Client: Toyota Kirloskar Motor</h4>
+                            <p>Architected backend services using CQRS and MediatR. Designed complex domain models with EF Core migrations. Applied logging and deep performance optimizations for plant maintenance modules.</p>
+                        </div>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="timeline-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="timeline-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jan 2025 – May 2025</span>
+                            <h3 class="timeline-role">Software Developer Intern</h3>
+                            <h4 class="timeline-company">RPNC Systems Pvt Ltd</h4>
+                            <p>Focused on frontend development utilizing Angular. Integrated frontend modules with backend APIs ensuring seamless real-time data flows and robust form validations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h2 class="section-title">Featured Work</h2>
+                    <p class="section-subtitle">What I've Built</p>
+                </div>
+                
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-aos="zoom-in-up" data-aos-delay="100">
+                        <div class="project-img-wrapper gradient-1">
+                            <i class="fa-solid fa-industry project-hero-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>.NET Core</span>
+                                <span>CQRS</span>
+                            </div>
+                            <h3>Plant Maintenance System</h3>
+                            <p>A highly scalable backend architecture utilizing MediatR and EF Code-First schemas to track and maintain massive equipment inventories.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-aos="zoom-in-up" data-aos-delay="200">
+                        <div class="project-img-wrapper gradient-2">
+                            <i class="fa-solid fa-bread-slice project-hero-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>Angular</span>
+                                <span>SQL Server</span>
+                            </div>
+                            <h3>Enterprise Bakery System</h3>
+                            <p>An end-to-end full stack catalog and ordering system featuring responsive Angular UIs, role-based access control, and complete IIS deployment.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-aos="zoom-in-up" data-aos-delay="300">
+                        <div class="project-img-wrapper gradient-3">
+                            <i class="fa-solid fa-shop project-hero-icon"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>Web API</span>
+                                <span>Payments</span>
+                            </div>
+                            <h3>Multi-Vendor E-Commerce</h3>
+                            <p>A dynamic marketplace with real-time updates, secure payment gateway integrations, and complex database query optimizations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <p class="section-subtitle">My Toolbelt</p>
+                </div>
+                
+                <div class="skills-container">
+                    <div class="skill-category" data-aos="fade-right" data-aos-delay="100">
+                        <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Backend</h3>
+                        <div class="skill-pills">
+                            <span>C#</span><span>.NET Core</span><span>Web API</span><span>MVC</span><span>CQRS</span><span>MediatR</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-icon"><i class="fa-solid fa-desktop"></i></div>
+                        <h3>Frontend</h3>
+                        <div class="skill-pills">
+                            <span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category" data-aos="fade-left" data-aos-delay="300">
+                        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Data & Cloud</h3>
+                        <div class="skill-pills">
+                            <span>SQL Server</span><span>MySQL</span><span>AWS Amplify</span><span>S3</span><span>CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-card" data-aos="zoom-in">
+                    <div class="contact-content">
+                        <h2>Ready to start your next project?</h2>
+                        <p>Let's work together to build something great.</p>
+                        <div class="contact-details">
+                            <a href="mailto:manjunathmbudagatti@gmail.com" class="contact-link">
+                                <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                                manjunathmbudagatti@gmail.com
+                            </a>
+                            <a href="tel:+917676297891" class="contact-link">
+                                <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                                +91-7676297891
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea placeholder="Your Message" rows="4" required></textarea>
+                            <button type="button" class="btn btn-primary btn-block" onclick="alert('Message feature simulated!')">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Manjunath<span class="dot">.</span></div>
+            <p>&copy; <script>document.write(new Date().getFullYear())</script> Manjunath M Budagatti.</p>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/ManjunathMBudagatti" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
